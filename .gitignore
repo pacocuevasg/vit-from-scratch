@@ -1,0 +1,4 @@
+__pycache__/
+mnist_cache/
+vit_weights.npz
+full_run.log
