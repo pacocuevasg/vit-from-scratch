@@ -1,5 +1,7 @@
 # ViT from Scratch
 
+[![tests](https://github.com/pacocuevasg/vit-from-scratch/actions/workflows/tests.yml/badge.svg)](https://github.com/pacocuevasg/vit-from-scratch/actions/workflows/tests.yml)
+
 **A complete Vision Transformer in NumPy — every gradient hand-written and numerically verified — plus an honest study of when attention earns its keep.**
 
 No PyTorch, no autograd. Patch embedding, CLS token, learned positional embeddings, pre-norm multi-head self-attention, GELU MLPs, LayerNorm, and Adam: all implemented explicitly in [`vit.py`](vit.py), with the backward pass of every module written by hand. Which raises the obvious question — *how do you know hand-written backprop is right?* You prove it.
